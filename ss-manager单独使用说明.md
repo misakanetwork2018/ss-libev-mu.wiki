@@ -49,4 +49,15 @@ stat: {"8001":11370}
 
 是一个键值对，键名为端口，键值为使用的流量。
 
-在官方文档有写：There is no way to reset the traffic statistics, unless you remove the port and add it again，翻译过来就是你想重置流量必须要删除端口以后再添加回来，我试了，是真的，虽然有一个 stat 命令，它确实可以“暂时重置”流量，但是一旦继续使用，流量还是跟着原来的记录去增长，而不是从头开始。这设计除了nc我没有别的想法，当然如果是妥协我也无话可说，至少说你没有给出一个理由就这么设计我是真的觉得nc。
+在官方文档有写：There is no way to reset the traffic statistics, unless you remove the port and add it again，翻译过来就是你想重置流量必须要删除端口以后再添加回来，我试了，是真的，虽然有一个 stat 命令，它确实可以“暂时重置”流量，但是一旦继续使用，流量还是跟着原来的记录去增长，而不是从头开始。
+
+### list
+这一个命令在官方文档里面根本没说，不知道是忘了写还是啥
+
+```
+[
+    {"server_port":"8888","password":"123456","method":"aes-128-gcm"}
+]
+```
+
+这个list只能获取 server_port, password, method 这三个信息，其他的看不到
