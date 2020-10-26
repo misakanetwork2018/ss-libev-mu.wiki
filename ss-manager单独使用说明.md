@@ -60,4 +60,4 @@ stat: {"8001":11370}
 ]
 ```
 
-这个list只能获取 server_port, password, method 这三个信息，其他的看不到
+这个list只能获取 server_port, password, method 这三个信息，其他的看不到（问就是我看过源码了）
