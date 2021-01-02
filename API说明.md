@@ -10,10 +10,10 @@
 | port     | int    | 是     | 端口     |
 | pass     | string     | 是     | 密码     |
 | method     | string     | 是     | 加密方式     |
-| fast_open     | bool     | 否     | （尚未开放）不清楚留空或false     |
-| mode     | string     | 否     | （尚未开放）端口模式，可选tcp/udp/tcp_and_udp，留空默认tcp_and_udp     |
-| plugin     | string     | 否     | （尚未开放）插件，不清楚留空     |
-| plugin_opts     | string     | 否     | （尚未开放）插件参数，不清楚留空     |
+| fast_open     | bool     | 否     | 不清楚留空或false     |
+| mode     | string     | 否     | 端口模式，可选tcp/udp/tcp_and_udp，留空默认tcp_and_udp     |
+| plugin     | string     | 否     | 插件，不清楚留空     |
+| plugin_opts     | string     | 否     | 插件参数，不清楚留空     |
 
 - 返回值示例
 ```
